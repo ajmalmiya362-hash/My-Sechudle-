@@ -1,0 +1,6 @@
+{
+  "name": "My Schedule",
+  "description": "Offline-first bilingual Nepali and English weekly schedule planner with local reminders, calendar export, and AI photo timetable import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
